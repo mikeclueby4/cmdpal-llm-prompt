@@ -1,0 +1,33 @@
+## User Secrets & Keys
+.env
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# MSIX packaging artifacts
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixbundle
+*.msixupload
+
+# Publish profiles and launchSettings are needed for deployment — keep them:
+# (do NOT add **/Properties/launchSettings.json or *.pubxml here)
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "LLMPrompt (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "LLMPrompt (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
